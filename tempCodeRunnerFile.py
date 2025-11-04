@@ -1,0 +1,1 @@
+self.imageLogo = QPixmap("images/satellite.png")
